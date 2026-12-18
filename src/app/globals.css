@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+:root {
+  --c: #00e5ff;
+  --c2: #7209b7;
+  --g: #00ff88;
+  --r: #ff3355;
+  --w: #ff9900;
+  --pk: #ff006e;
+  --bg: #06070f;
+  --card: #080a14;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  background-color: #06070f !important;
+  color: #e8edf5 !important;
+  margin: 0;
+  padding: 0;
+  font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: hidden;
+  background-image: 
+    radial-gradient(circle at 50% 0%, rgba(0, 229, 255, 0.08) 0%, transparent 60%),
+    radial-gradient(circle at 100% 100%, rgba(114, 9, 183, 0.08) 0%, transparent 50%);
+  background-attachment: fixed;
+}
+
+.font-orbitron {
+  font-family: 'Orbitron', monospace, sans-serif !important;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace !important;
+}
+
+/* Base resets so buttons never look like raw browser buttons */
+button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+input {
+  outline: none;
+  font-family: inherit;
+}
+
+/* AveOne Cyber Cards */
+.cyber-card {
+  background: rgba(8, 10, 20, 0.9) !important;
+  border: 1px solid rgba(0, 229, 255, 0.15) !important;
+  border-radius: 14px !important;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5), inset 0 0 0 1px rgba(255, 255, 255, 0.02);
+  transition: all 0.25s ease;
+}
+
+.cyber-card:hover {
+  border-color: rgba(0, 229, 255, 0.3) !important;
+  box-shadow: 0 8px 30px rgba(0, 229, 255, 0.1), inset 0 0 0 1px rgba(0, 229, 255, 0.08);
+}
+
+/* AveOne Primary Neon Button */
+.btn-cyber-primary {
+  background: linear-gradient(135deg, #00e5ff 0%, #7209b7 60%, #ff006e 100%) !important;
+  color: #ffffff !important;
+  font-family: 'Orbitron', monospace !important;
+  font-weight: 800 !important;
+  letter-spacing: 1.5px;
+  border: none !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 20px rgba(0, 229, 255, 0.3), 0 0 10px rgba(114, 9, 183, 0.3) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-cyber-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 28px rgba(0, 229, 255, 0.5), 0 0 15px rgba(255, 0, 110, 0.4) !important;
+}
+
+.btn-cyber-primary:active {
+  transform: translateY(0);
+}
+
+.btn-cyber-primary:disabled {
+  opacity: 0.45 !important;
+  cursor: not-allowed !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* Cyber Tab Pills */
+.tab-pill {
+  background: rgba(255, 255, 255, 0.03) !important;
+  border: 1px solid rgba(255, 255, 255, 0.07) !important;
+  border-radius: 10px !important;
+  color: #8ca0be !important;
+  font-family: 'JetBrains Mono', monospace !important;
+  font-size: 11px !important;
+  padding: 8px 14px !important;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.tab-pill:hover {
+  background: rgba(255, 255, 255, 0.06) !important;
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+.tab-pill-active {
+  background: rgba(0, 229, 255, 0.12) !important;
+  border-color: rgba(0, 229, 255, 0.45) !important;
+  color: #00e5ff !important;
+  box-shadow: 0 0 15px rgba(0, 229, 255, 0.25) !important;
+  font-weight: 700 !important;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #06070f;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 229, 255, 0.25);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 229, 255, 0.5);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
